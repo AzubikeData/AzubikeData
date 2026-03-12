@@ -44,3 +44,10 @@ SQL project focused on cleaning and standardizing a global layoffs dataset for a
 
 📧 Email: azubikenwaejike@gmail.com  
 🔗 GitHub: https://github.com/AzubikeData
+## 📊 GitHub Stats
+
+![Miracle's GitHub stats](https://github-readme-stats.vercel.app/api?username=AzubikeData&show_icons=true&theme=default)
+
+## 💻 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AzubikeData&layout=compact)
